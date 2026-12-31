@@ -2,7 +2,9 @@
 
 A course assignment: two screens of a food delivery app built in Flutter from a Figma design.
 
-![Screens](mm6.jpg)
+| Home | Cart and checkout |
+| :---: | :---: |
+| <img src="screenshots/home.png" width="240"/> | <img src="screenshots/cart.png" width="240"/> |
 
 ## Screens
 
