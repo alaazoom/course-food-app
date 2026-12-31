@@ -1,8 +1,26 @@
-# course-food-app
+# Food app UI, two screens
 
-## Screenshot
+A course assignment: two screens of a food delivery app built in Flutter from a Figma design.
 
-![mm3](mm6.jpg)
+![Screens](mm6.jpg)
 
-## Description
-foodapp2 A new Flutter project.
+## Screens
+
+- Home: a search bar, a popular food grid and a recommended row
+- A cart and checkout screen: cart items, delivery address, order review and a pay button
+- The product and category images live in `images/`; the layout uses a small set of helper widgets (`maAppBar`, `myGridView`) to keep the spacing consistent
+
+## Note on sizes
+
+The screens were built and checked on the design's own screen size, so the measurements are fixed to the design rather than scaling on every device.
+
+## Stack
+
+Flutter, Dart. No state management and no backend; the data is local.
+
+## Running it
+
+    git clone https://github.com/alaazoom/course-food-app.git
+    cd course-food-app
+    flutter pub get
+    flutter run
